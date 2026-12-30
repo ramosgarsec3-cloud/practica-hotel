@@ -9,7 +9,7 @@
       font-family: Arial, sans-serif;
       background-color: #f7f3fa;
       color: #333333;
-      max-width: 700px;
+      max-width: 1000px;
       margin: 0 auto;
       padding: 20px;
     }
@@ -38,18 +38,47 @@
       height: auto;
       border-radius: 8px;
     }
+    .tarjeta {
+      background-color: white;
+      padding: 16px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    .precio {
+      color: #6b3fa0;
+      font-weight: bold;
+    }
+    .habitaciones {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
   </style>
 </head>
 <body>
   <h1>Hotel Jacaranda</h1>
   <p>Hotel inventado para practicar.</p>
     <h2>Habitaciones</h2>
-  <img src="habitacion.jpg" alt="Habitación del hotel con cama">
-  <ul>
-    <li>Sencilla</li>
-    <li>Doble</li>
-    <li>Suite</li>
-  </ul>
+<div class="habitaciones">
+  <div class="tarjeta">
+    <img src="habitacion.jpg" alt="Habitación del hotel con cama">
+    <h3>Sencilla</h3>
+    <p>Una cama individual, baño privado y wifi.</p>
+    <p class="precio">$800 por noche</p>
+  </div>
+  <div class="tarjeta">
+    <img src="habitacion.jpg" alt="Habitación del hotel con cama">
+    <h3>Doble</h3>
+    <p>Dos camas individuales, baño privado y wifi.</p>
+    <p class="precio">$1,600 por noche</p>
+  </div>
+  <div class="tarjeta">
+    <img src="habitacion.jpg" alt="Habitación del hotel con cama">
+    <h3>Suite</h3>
+    <p>Una cama king size, baño privado, jacuzzi y wifi.</p>
+    <p class="precio">$1,800 por noche</p>
+  </div>
+</div>
     <h2>Servicios</h2>
   <ul>
     <li>Desayunos</li>
