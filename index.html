@@ -22,12 +22,29 @@
       color: #2e7d5b;
       text-align: center;
     }
+    .boton {
+      display: inline-block;
+      background-color: #1b7a43;
+      color: white;
+      padding: 14px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .secundario {
+      background-color: #444444;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
   </style>
 </head>
 <body>
   <h1>Hotel Jacaranda</h1>
   <p>Hotel inventado para practicar.</p>
     <h2>Habitaciones</h2>
+  <img src="habitacion.jpg" alt="Habitación del hotel con cama">
   <ul>
     <li>Sencilla</li>
     <li>Doble</li>
@@ -39,8 +56,12 @@
     <li>Spa</li>
   </ul>
     <h2>Contacto</h2>
+   <p>
+    <a class="boton" href="https://wa.me/?text=Hola,%20quiero%20información">Escríbenos por WhatsApp</a>
+  </p>
+    <h2>Ubicación</h2>
   <p>
-    <a href="https://wa.me/?text=Hola,%20quiero%20información">Escríbenos por WhatsApp</a>
+    <a class="boton secundario" href="https://maps.app.goo.gl/i83WoH6oH4dgv8wm6">Ver ubicación</a>
   </p>
 </body>
 </html>
