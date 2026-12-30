@@ -33,6 +33,9 @@
     .secundario {
       background-color: #444444;
     }
+    .centrado {
+      text-align: center;
+    }
     img {
       max-width: 100%;
       height: auto;
@@ -53,11 +56,24 @@
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 20px;
     }
+      .portada {
+      background-color: #6b3fa0;
+      color: white;
+      text-align: center;
+      padding: 48px 20px;
+      border-radius: 12px;
+    }
+    .portada h1 {
+      color: white;
+    }
   </style>
 </head>
 <body>
-  <h1>Hotel Jacaranda</h1>
-  <p>Hotel inventado para practicar.</p>
+  <header class="portada">
+    <h1>Hotel Jacaranda</h1>
+    <p>Descansa en el corazón de la ciudad</p>
+    <a class="boton" href="https://wa.me/?text=Hola,%20quiero%20reservar">Reservar por WhatsApp</a>
+  </header>
     <h2>Habitaciones</h2>
 <div class="habitaciones">
   <div class="tarjeta">
@@ -85,13 +101,16 @@
     <li>Spa</li>
   </ul>
     <h2>Contacto</h2>
-   <p>
+   <p class="centrado">
     <a class="boton" href="https://wa.me/?text=Hola,%20quiero%20información">Escríbenos por WhatsApp</a>
   </p>
     <h2>Ubicación</h2>
-  <p>
+  <p class="centrado">
     <a class="boton secundario" href="https://maps.app.goo.gl/i83WoH6oH4dgv8wm6">Ver ubicación</a>
   </p>
+   <footer>
+    <p>Hotel inventado. Página de muestra.</p>
+  </footer>
 </body>
 </html>
  
